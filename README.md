@@ -7,7 +7,7 @@
 > - **Name:** Nikhil Singh
 > - **University Roll No:** 202401100400128
 > - **GitHub (fork):** https://github.com/Nikhilsingh7130/SSED-ESE-Set-B
-> - **Pull Request:** (create after pushing)
+> - **Pull Request:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/142
 > - **Docker Hub:** nikhil7130
 
 ---
